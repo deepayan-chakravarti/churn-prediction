@@ -6,4 +6,5 @@ seaborn
 missingno
 pyarrow
 fastparquet
+sklearn
 #-e .
