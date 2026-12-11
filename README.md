@@ -8,4 +8,7 @@
 - Proceeded with data cleaning steps in the EDA
 - Compared AUC scores of different feature categories for data analysis
 - Modified and reran the feature engineering pipeline
-- 
+- Built the cleaned version of the parquet file
+- Finalized feature config
+- Successfully ran data ingestion steps to split into train and test
+-

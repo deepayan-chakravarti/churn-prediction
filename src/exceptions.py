@@ -26,6 +26,6 @@ if __name__=="__main__":
         num = 1/0
     except Exception as e:
         logging.info("Division by zero")
-        raise CustomException(e, sys) from None
+        raise CustomException(e, sys) from None 
 
 
