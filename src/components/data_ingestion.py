@@ -1,3 +1,5 @@
+#purpose: verify the cleaning steps have been loaded on to kkbox_clean.parquet and then split the data into train and test 
+
 import sys
 from dataclasses import dataclass
 
@@ -19,6 +21,8 @@ class DataIngestionConfig:
 class DataIngestion:
     def __init__(self):
         self.config = DataIngestionConfig
+
+    # these rules are already in place in kkbox_clean.parquet
 
     # def apply_population_rules(self, df: pd.DataFrame) -> pd.DataFrame:
     #     n0 = len(df)
