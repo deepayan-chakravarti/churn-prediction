@@ -21,6 +21,8 @@ sdist/
 var/
 data/
 artifacts/
+mlruns/
+logs/
 wheels/
 share/python-wheels/
 *.egg-info/
@@ -33,6 +35,9 @@ MANIFEST
 #   before PyInstaller builds the exe, so as to inject date/other infos into it.
 *.manifest
 *.spec
+
+#mlflow
+mlflow.db
 
 # Installer logs
 pip-log.txt

@@ -7,4 +7,6 @@ missingno
 pyarrow
 fastparquet
 sklearn
+mlflow
+xgboost
 #-e .

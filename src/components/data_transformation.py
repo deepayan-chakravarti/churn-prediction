@@ -1,14 +1,20 @@
 #purpose: data preprocessing
+# log1p transform (log(1 + x)) for values of LOG_COLS
+# SimpleImputer is used to fill NaN values with median values for LOG_COLS and NUM_COLS
+# StandardScaler is used to give mean 0 and std 1 for SMOTENC later on for LOG_COLS and NUM_COLS
+# OrdinalEncoder is used to convert each category into an integer for CAT_COLS
+# Pipeline creates a chain for all these steps
+# ColumnTransformer applies the changes to different columns
+# after these steps, split both train and test parquets into X (containing all the features) and Y (just the target) and Test (core)
+# to be used later on for evaluation
 
 import sys
-
 import numpy as np
 import pandas as pd
 from sklearn.compose import ColumnTransformer
 from sklearn.impute import SimpleImputer
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import FunctionTransformer, OrdinalEncoder, StandardScaler
-
 from src.config import (
     TARGET, SEGMENT_COL, FEATURES,
     LOG_COLS, NUM_COLS, FLAG_COLS, CAT_COLS
